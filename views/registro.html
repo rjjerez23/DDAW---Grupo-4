@@ -67,16 +67,16 @@
                                 <label class="field">
                                     <span class="label">Número de matrícula</span>
                                     <input class="input" type="text" id="matricula" name="matricula"
-                                        placeholder="Ej. 2026-0034" pattern="\d{4}-\d{4}" inputmode="numeric"
+                                        placeholder="Ej. 100053078" inputmode="numeric" maxlength="9"
                                         aria-describedby="matricula-help matricula-error" required>
-                                    <small class="help" id="matricula-help">Formato: año y cuatro dígitos.</small>
-                                    <small class="field-error" id="matricula-error" hidden>Usa el formato 2026-0034.</small>
+                                    <small class="help" id="matricula-help">Formato: 9 dígitos.</small>
+                                    <small class="field-error" id="matricula-error" hidden></small>
                                 </label>
 
                                 <label class="field">
                                     <span class="label">Correo electrónico</span>
                                     <input class="input" type="email" id="correo" name="correo"
-                                        placeholder="ejemplo@correo.com" autocomplete="email"
+                                        placeholder="nombre@p.uapa.edu.do" autocomplete="email"
                                         aria-describedby="correo-error" required>
                                     <small class="field-error" id="correo-error" hidden>Escribe un correo válido.</small>
                                 </label>
@@ -101,48 +101,51 @@
                                         <select class="select" id="carrera" name="carrera"
                                             aria-describedby="carrera-error" required>
                                             <option value="">Selecciona una carrera</option>
-                                            <option value="lic-administracion-empresas">Licenciatura en Administración de Empresas</option>
-                                            <option value="lic-administracion-empresas-turisticas">Licenciatura en Administración de Empresas Turísticas</option>
-                                            <option value="lic-contabilidad-empresarial">Licenciatura en Contabilidad Empresarial</option>
-                                            <option value="lic-mercadeo">Licenciatura en Mercadeo</option>
-                                            <option value="lic-lenguas-modernas-turismo">Licenciatura en Lenguas Modernas, Mención Turismo</option>
-                                            <option value="lic-ciencia-datos">Licenciatura en Ciencia de Datos</option>
-                                            <option value="lic-informatica-gerencial">Licenciatura en Informática Gerencial</option>
-                                            <option value="ing-software">Ingeniería en Software</option>
-                                            <option value="lic-enfermeria">Licenciatura en Enfermería</option>
-                                            <option value="lic-psicologia">Licenciatura en Psicología</option>
-                                            <option value="lic-psicologia-clinica">Licenciatura en Psicología Clínica</option>
-                                            <option value="lic-psicologia-educativa">Licenciatura en Psicología Educativa</option>
-                                            <option value="lic-psicologia-industrial">Licenciatura en Psicología Industrial</option>
-                                            <option value="lic-educacion-artistica">Licenciatura en Educación Artística</option>
-                                            <option value="lic-educacion-inicial">Licenciatura en Educación Inicial</option>
-                                            <option value="lic-educacion-primaria-primer-ciclo">Licenciatura en Educación Primaria, Primer Ciclo</option>
-                                            <option value="edu-lenguas-extranjeras-ingles">Educación, Mención Lenguas Extranjeras: Inglés</option>
-                                            <option value="edu-lenguas-extranjeras-frances">Educación, Mención Lenguas Extranjeras: Francés</option>
-                                            <option value="edu-secundaria-lengua-espanola-literatura">Educación Secundaria: Lengua Española y Literatura</option>
-                                            <option value="edu-secundaria-matematica-fisica">Educación Secundaria: Matemática y Física</option>
-                                            <option value="edu-secundaria-ciencias-sociales">Educación Secundaria: Ciencias Sociales</option>
-                                            <option value="lic-derecho">Licenciatura en Derecho</option>
-                                            <option value="lic-periodismo-digital">Licenciatura en Periodismo Digital</option>
-                                            <option value="ts-agrimensura">Técnico Superior en Agrimensura</option>
-                                            <option value="ts-gestion-servicios-viajes-eventos">Técnico Superior en Gestión de Servicios de Viajes y Eventos</option>
+                                            <optgroup label="Ciencias Jurídicas y Políticas">
+                                                <option value="lic-derecho">Licenciatura en Derecho</option>
+                                            </optgroup>
+                                            <optgroup label="Negocios y Turismo">
+                                                <option value="lic-administracion-empresas">Licenciatura en Administración de Empresas</option>
+                                                <option value="lic-administracion-empresas-turisticas">Licenciatura en Administración de Empresas Turísticas</option>
+                                                <option value="lic-contabilidad-empresarial">Licenciatura en Contabilidad Empresarial</option>
+                                                <option value="lic-lenguas-modernas-turismo">Licenciatura en Lenguas Modernas Mención Turismo</option>
+                                                <option value="lic-mercadeo">Licenciatura en Mercadeo</option>
+                                            </optgroup>
+                                            <optgroup label="Ingeniería y Tecnología">
+                                                <option value="ts-agrimensura">Agrimensura</option>
+                                                <option value="lic-ciencia-datos">Licenciatura en Ciencia de Datos</option>
+                                                <option value="lic-informatica-gerencial">Licenciatura en Informática Gerencial</option>
+                                                <option value="ing-software">Ingeniería en Software</option>
+                                            </optgroup>
+                                            <optgroup label="Ciencias de la Salud y Psicología">
+                                                <option value="lic-enfermeria">Licenciatura en Enfermería</option>
+                                                <option value="lic-psicologia">Licenciatura en Psicología</option>
+                                                <option value="lic-psicologia-clinica">Licenciatura en Psicología Clínica</option>
+                                                <option value="lic-psicologia-educativa">Licenciatura en Psicología Educativa</option>
+                                                <option value="lic-psicologia-industrial">Licenciatura en Psicología Industrial</option>
+                                            </optgroup>
+                                            <optgroup label="Educación y Formación General">
+                                                <option value="lic-educacion-artistica">Licenciatura en Educación Artística</option>
+                                                <option value="lic-educacion-inicial">Licenciatura en Educación Inicial</option>
+                                                <option value="edu-lenguas-extranjeras-frances">Licenciatura en Educación Mención Lenguas Extranjeras (Francés)</option>
+                                                <option value="edu-lenguas-extranjeras-ingles">Licenciatura en Educación Mención Lenguas Extranjeras (Inglés)</option>
+                                                <option value="lic-educacion-primaria-primer-ciclo">Licenciatura en Educación Primaria, Primer Ciclo</option>
+                                                <option value="edu-secundaria-lengua-espanola-literatura">Licenciatura en Educación Secundaria: Lengua Española y Literatura</option>
+                                                <option value="edu-secundaria-matematica-fisica">Licenciatura en Educación Secundaria: Matemática y Física</option>
+                                            </optgroup>
+                                            <optgroup label="Ciencias Sociales y Comunicación">
+                                                <option value="lic-periodismo-digital">Licenciatura en Periodismo Digital</option>
+                                            </optgroup>
                                         </select>
                                         <small class="field-error" id="carrera-error" hidden>Selecciona una carrera.</small>
-                                    </label>
-
-                                    <label class="field">
-                                        <span class="label">Asignatura</span>
-                                        <input class="input" type="text" id="asignatura" name="asignatura"
-                                            placeholder="Ej. Introducción a la programación"
-                                            aria-describedby="asignatura-error" required>
-                                        <small class="field-error" id="asignatura-error" hidden>Escribe el nombre de la asignatura.</small>
                                     </label>
                                 </div>
 
                                 <label class="field">
                                     <span class="label">Comentarios o solicitudes <span class="text-muted">(opcional)</span></span>
-                                    <textarea class="textarea" id="comentarios" name="comentarios" rows="4"
-                                        placeholder="Escribe aquí tus comentarios..."></textarea>
+                                    <textarea class="textarea" id="comentarios" name="comentarios" rows="4" maxlength="500"
+                                        placeholder="Escribe aquí tus comentarios..." aria-describedby="comentarios-error"></textarea>
+                                    <small class="field-error" id="comentarios-error" hidden></small>
                                 </label>
                             </div>
                         </fieldset>
@@ -178,44 +181,8 @@
         </section>
     </main>
 
-    <script>
-        const form = document.querySelector("[data-registration-form]");
-        const success = document.querySelector("[data-form-success]");
-
-        const showValidity = (control) => {
-            const error = document.getElementById(`${control.id}-error`);
-            const invalid = !control.checkValidity();
-            if (invalid) control.setAttribute("aria-invalid", "true");
-            else control.removeAttribute("aria-invalid");
-            if (error) error.hidden = !invalid;
-            return invalid;
-        };
-
-        form?.addEventListener("submit", (event) => {
-            event.preventDefault();
-            const invalid = [...form.elements].filter((control) => control.required && showValidity(control));
-
-            if (invalid.length) {
-                success.hidden = true;
-                invalid[0].focus({ preventScroll: true });
-                invalid[0].scrollIntoView({ behavior: "smooth", block: "center" });
-                return;
-            }
-
-            form.reset();
-            success.hidden = false;
-            success.scrollIntoView({ behavior: "smooth", block: "center" });
-        });
-
-        form?.addEventListener("input", ({ target }) => {
-            if (target.getAttribute("aria-invalid") === "true") showValidity(target);
-        });
-
-        form?.addEventListener("reset", () => {
-            form.querySelectorAll("[aria-invalid]").forEach((control) => control.removeAttribute("aria-invalid"));
-            form.querySelectorAll(".field-error").forEach((error) => (error.hidden = true));
-        });
-    </script>
+    <script src="../js/constants.js"></script>
+    <script src="../js/functions.js"></script>
 
 </body>
 
