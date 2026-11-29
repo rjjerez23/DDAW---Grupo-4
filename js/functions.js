@@ -70,3 +70,8 @@ function validatePhone(value) {
 
   return "";
 }
+
+// Career must be one of the known options.
+function validateCareer(value) {
+  return CAREERS.has(value) ? "" : "Select a career from the list.";
+}
