@@ -84,3 +84,7 @@ function validateSubject(value) {
 function validateComments(value) {
   return value.length <= MAX_COMMENTS_LENGTH ? "" : `Use at most ${MAX_COMMENTS_LENGTH} characters.`;
 }
+
+function validateTerms(checked) {
+  return checked ? "" : "Confirm your details to continue.";
+}
