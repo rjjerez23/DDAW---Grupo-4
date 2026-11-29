@@ -28,10 +28,6 @@ const samples = {
     valid: ["ing-software", "lic-derecho", "ts-agrimensura"],
     invalid: ["", "edu-secundaria-ciencias-sociales", "hacked-value"]
   },
-  asignatura: {
-    valid: ["Introducción a la programación", "Ética"],
-    invalid: ["", "   ", "Ma"]
-  },
   comentarios: {
     valid: ["", "Hello", "a".repeat(500)],
     invalid: ["a".repeat(501)]

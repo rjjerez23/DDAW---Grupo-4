@@ -76,10 +76,6 @@ function validateCareer(value) {
   return CAREERS.has(value) ? "" : "Select a career from the list.";
 }
 
-function validateSubject(value) {
-  return value.trim().length >= 3 ? "" : "Enter the subject name.";
-}
-
 // Optional field, only the length is checked.
 function validateComments(value) {
   return value.length <= MAX_COMMENTS_LENGTH ? "" : `Use at most ${MAX_COMMENTS_LENGTH} characters.`;
@@ -96,7 +92,6 @@ const VALIDATORS = {
   correo: validateEmail,
   telefono: validatePhone,
   carrera: validateCareer,
-  asignatura: validateSubject,
   comentarios: validateComments,
   aceptacion: validateTerms
 };
