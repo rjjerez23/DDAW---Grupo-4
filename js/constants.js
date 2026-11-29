@@ -43,3 +43,8 @@ const EMAIL_PATTERN = /^[^\s@]+@([a-z0-9-]+\.)*uapa\.edu\.do$/i;
 const DR_AREA_CODES = ["809", "829", "849"];
 const MAX_COMMENTS_LENGTH = 500;
 const STUDENT_ID_LENGTH = 9;
+
+// Node (tests) only, skipped in the browser.
+if (typeof module !== "undefined") {
+  module.exports = { CAREERS, EMAIL_PATTERN, DR_AREA_CODES, MAX_COMMENTS_LENGTH, STUDENT_ID_LENGTH };
+}

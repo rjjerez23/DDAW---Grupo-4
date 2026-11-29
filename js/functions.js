@@ -144,3 +144,8 @@ function initRegistrationForm(form) {
 if (typeof document !== "undefined") {
   initRegistrationForm(document.querySelector("[data-registration-form]"));
 }
+
+// Node (tests) only, skipped in the browser.
+if (typeof module !== "undefined") {
+  module.exports = VALIDATORS;
+}
