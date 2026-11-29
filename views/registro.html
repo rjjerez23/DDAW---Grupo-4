@@ -151,8 +151,9 @@
 
                                 <label class="field">
                                     <span class="label">Comentarios o solicitudes <span class="text-muted">(opcional)</span></span>
-                                    <textarea class="textarea" id="comentarios" name="comentarios" rows="4"
-                                        placeholder="Escribe aquí tus comentarios..."></textarea>
+                                    <textarea class="textarea" id="comentarios" name="comentarios" rows="4" maxlength="500"
+                                        placeholder="Escribe aquí tus comentarios..." aria-describedby="comentarios-error"></textarea>
+                                    <small class="field-error" id="comentarios-error" hidden></small>
                                 </label>
                             </div>
                         </fieldset>
