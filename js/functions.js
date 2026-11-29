@@ -7,11 +7,11 @@ function validateName(value) {
   const name = value.trim().replace(/\s+/g, " ");
 
   if (name === "") {
-    return "Enter your full name.";
+    return "Escribe tu nombre completo.";
   }
 
   if (!/^\p{L}+(?: \p{L}+)+$/u.test(name)) {
-    return "Enter first and last name, using letters only.";
+    return "Escribe nombre y apellido, solo con letras.";
   }
 
   return "";
@@ -22,15 +22,15 @@ function validateStudentId(value) {
   const id = value.trim();
 
   if (id === "") {
-    return "Enter your student ID.";
+    return "Escribe tu número de matrícula.";
   }
 
   if (!/^\d+$/.test(id)) {
-    return "Use digits only.";
+    return "Usa solo números.";
   }
 
   if (id.length !== STUDENT_ID_LENGTH) {
-    return `The student ID must have ${STUDENT_ID_LENGTH} digits.`;
+    return `La matrícula debe tener ${STUDENT_ID_LENGTH} dígitos.`;
   }
 
   return "";
@@ -41,11 +41,11 @@ function validateEmail(value) {
   const email = value.trim();
 
   if (email === "") {
-    return "Enter your institutional email address.";
+    return "Escribe tu correo institucional.";
   }
 
   if (!EMAIL_PATTERN.test(email)) {
-    return "Use your institutional email that ends as @X.uapa.edu.do";
+    return "Usa tu correo institucional que termina en uapa.edu.do.";
   }
 
   return "";
@@ -56,7 +56,7 @@ function validatePhone(value) {
   const phone = value.trim();
 
   if (phone === "") {
-    return "Enter your phone number.";
+    return "Escribe tu número de teléfono.";
   }
 
   let digits = phone.replace(/\D/g, "");
@@ -65,7 +65,7 @@ function validatePhone(value) {
   }
 
   if (!/^[\d\s()+-]+$/.test(phone) || digits.length !== 10 || !DR_AREA_CODES.includes(digits.slice(0, 3))) {
-    return "Enter a 10-digit number starting with 809, 829 or 849.";
+    return "Escribe un número de 10 dígitos que empiece por 809, 829 u 849.";
   }
 
   return "";
@@ -73,16 +73,16 @@ function validatePhone(value) {
 
 // Career must be one of the known options.
 function validateCareer(value) {
-  return CAREERS.has(value) ? "" : "Select a career from the list.";
+  return CAREERS.has(value) ? "" : "Selecciona una carrera de la lista.";
 }
 
 // Optional field, only the length is checked.
 function validateComments(value) {
-  return value.length <= MAX_COMMENTS_LENGTH ? "" : `Use at most ${MAX_COMMENTS_LENGTH} characters.`;
+  return value.length <= MAX_COMMENTS_LENGTH ? "" : `Usa como máximo ${MAX_COMMENTS_LENGTH} caracteres.`;
 }
 
 function validateTerms(checked) {
-  return checked ? "" : "Confirm your details to continue.";
+  return checked ? "" : "Confirma los datos para continuar.";
 }
 
 // Maps each form field id to its validator.
