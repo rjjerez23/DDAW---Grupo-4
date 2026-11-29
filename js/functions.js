@@ -50,3 +50,23 @@ function validateEmail(value) {
 
   return "";
 }
+
+// Dominican number: 10 digits starting with 809, 829 or 849 (optional leading 1).
+function validatePhone(value) {
+  const phone = value.trim();
+
+  if (phone === "") {
+    return "Enter your phone number.";
+  }
+
+  let digits = phone.replace(/\D/g, "");
+  if (digits.length === 11 && digits.startsWith("1")) {
+    digits = digits.slice(1);
+  }
+
+  if (!/^[\d\s()+-]+$/.test(phone) || digits.length !== 10 || !DR_AREA_CODES.includes(digits.slice(0, 3))) {
+    return "Enter a 10-digit number starting with 809, 829 or 849.";
+  }
+
+  return "";
+}
