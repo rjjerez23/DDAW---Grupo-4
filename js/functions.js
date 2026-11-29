@@ -79,3 +79,8 @@ function validateCareer(value) {
 function validateSubject(value) {
   return value.trim().length >= 3 ? "" : "Enter the subject name.";
 }
+
+// Optional field, only the length is checked.
+function validateComments(value) {
+  return value.length <= MAX_COMMENTS_LENGTH ? "" : `Use at most ${MAX_COMMENTS_LENGTH} characters.`;
+}
