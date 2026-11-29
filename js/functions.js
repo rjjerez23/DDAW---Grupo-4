@@ -88,3 +88,59 @@ function validateComments(value) {
 function validateTerms(checked) {
   return checked ? "" : "Confirm your details to continue.";
 }
+
+// Maps each form field id to its validator.
+const VALIDATORS = {
+  nombre: validateName,
+  matricula: validateStudentId,
+  correo: validateEmail,
+  telefono: validatePhone,
+  carrera: validateCareer,
+  asignatura: validateSubject,
+  comentarios: validateComments,
+  aceptacion: validateTerms
+};
+
+// Validates one field, shows its error message and returns true when valid.
+function validateField(control) {
+  const message = VALIDATORS[control.id](control.type === "checkbox" ? control.checked : control.value);
+  const error = document.getElementById(`${control.id}-error`);
+
+  control.toggleAttribute("aria-invalid", message !== "");
+  if (error) {
+    error.textContent = message;
+    error.hidden = message === "";
+  }
+
+  return message === "";
+}
+
+// Runs every validator when the registration form is submitted.
+function initRegistrationForm(form) {
+  if (!form) return;
+  const success = document.querySelector("[data-form-success]");
+  const fields = () => Array.from(form.elements).filter((control) => control.id in VALIDATORS);
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const invalid = fields().filter((control) => !validateField(control));
+    success.hidden = invalid.length > 0;
+
+    if (invalid.length > 0) {
+      invalid[0].focus();
+      return;
+    }
+
+    form.reset();
+    success.scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+
+  form.addEventListener("reset", () => {
+    fields().forEach((control) => control.removeAttribute("aria-invalid"));
+    form.querySelectorAll(".field-error").forEach((error) => (error.hidden = true));
+  });
+}
+
+if (typeof document !== "undefined") {
+  initRegistrationForm(document.querySelector("[data-registration-form]"));
+}

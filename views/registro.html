@@ -181,45 +181,6 @@
     <script src="../js/constants.js"></script>
     <script src="../js/functions.js"></script>
 
-    <script>
-        const form = document.querySelector("[data-registration-form]");
-        const success = document.querySelector("[data-form-success]");
-
-        const showValidity = (control) => {
-            const error = document.getElementById(`${control.id}-error`);
-            const invalid = !control.checkValidity();
-            if (invalid) control.setAttribute("aria-invalid", "true");
-            else control.removeAttribute("aria-invalid");
-            if (error) error.hidden = !invalid;
-            return invalid;
-        };
-
-        form?.addEventListener("submit", (event) => {
-            event.preventDefault();
-            const invalid = [...form.elements].filter((control) => control.required && showValidity(control));
-
-            if (invalid.length) {
-                success.hidden = true;
-                invalid[0].focus({ preventScroll: true });
-                invalid[0].scrollIntoView({ behavior: "smooth", block: "center" });
-                return;
-            }
-
-            form.reset();
-            success.hidden = false;
-            success.scrollIntoView({ behavior: "smooth", block: "center" });
-        });
-
-        form?.addEventListener("input", ({ target }) => {
-            if (target.getAttribute("aria-invalid") === "true") showValidity(target);
-        });
-
-        form?.addEventListener("reset", () => {
-            form.querySelectorAll("[aria-invalid]").forEach((control) => control.removeAttribute("aria-invalid"));
-            form.querySelectorAll(".field-error").forEach((error) => (error.hidden = true));
-        });
-    </script>
-
 </body>
 
 </html>
