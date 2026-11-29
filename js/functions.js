@@ -6,11 +6,11 @@ By the way, you must import first ./constants.js file first, some functions depe
 function validateName(value) {
   const name = value.trim().replace(/\s+/g, " ");
 
-  if (name === " ") {
+  if (name === "") {
     return "Enter your full name.";
   }
 
-  if (/^\p{L}+(?: \p{L}+)+$/u.test(name)) {
+  if (!/^\p{L}+(?: \p{L}+)+$/u.test(name)) {
     return "Enter first and last name, using letters only.";
   }
 
@@ -25,7 +25,7 @@ function validateStudentId(value) {
     return "Enter your student ID.";
   }
 
-  if (!/^d+$/.test(id)) {
+  if (!/^\d+$/.test(id)) {
     return "Use digits only.";
   }
 
