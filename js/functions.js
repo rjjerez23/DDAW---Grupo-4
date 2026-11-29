@@ -75,3 +75,7 @@ function validatePhone(value) {
 function validateCareer(value) {
   return CAREERS.has(value) ? "" : "Select a career from the list.";
 }
+
+function validateSubject(value) {
+  return value.trim().length >= 3 ? "" : "Enter the subject name.";
+}
