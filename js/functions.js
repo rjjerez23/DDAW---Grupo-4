@@ -35,3 +35,18 @@ function validateStudentId(value) {
 
   return "";
 }
+
+function validateEmail(value) {
+
+  const email = value.trim();
+
+  if (email === "") {
+    return "Enter your institutional email address.";
+  }
+
+  if (!EMAIL_PATTERN.test(email)) {
+    return "Use your institutional email that ends as @X.uapa.edu.do";
+  }
+
+  return "";
+}
