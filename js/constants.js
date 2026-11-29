@@ -41,6 +41,5 @@ const CAREERS = new Set([
 const EMAIL_PATTERN = /^[^\s@]+@([a-z0-9-]+\.)*uapa\.edu\.do$/i;
 
 const DR_AREA_CODES = ["809", "829", "849"];
-const MIN_ENROLLMENT_YEAR = 2000;
 const MAX_COMMENTS_LENGTH = 500;
 const STUDENT_ID_LENGTH = 9;
