@@ -1,281 +1,274 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="UniCore, plataforma universitaria moderna para estudiantes y profesores.">
 
-    <title>Inicio · Sistema de Gestión Académica</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+    <title>UniCore | Plataforma Universitaria</title>
 </head>
 
 <body>
 
-    <div class="app">
+    <!-- ENCABEZADO PRINCIPAL -->
+    <header>
+        <h1>UniCore</h1>
+        <p>Tu universidad, conectada en un solo lugar.</p>
 
-        <aside class="sidebar">
-            <div class="sidebar__brand">
-                <a class="brand" href="index.html">
-                    <span class="brand__mark"><span></span><span></span><span></span><span></span></span>
-                    <span class="brand__text">
-                        <span class="brand__name">UniCore</span>
-                        <span class="brand__institution">UAPA</span>
-                    </span>
-                </a>
-            </div>
+        <!-- MENÚ DE NAVEGACIÓN -->
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Sobre UniCore</a></li>
+                <li><a href="#funcionalidades">Funcionalidades</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
 
-            <nav aria-label="Principal">
-                <div class="nav-group">
-                    <p class="nav-label">Principal</p>
-                    <a class="nav-item" href="index.html" aria-current="page">
-                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
-                        Inicio
-                    </a>
-                    <a class="nav-item" href="#estudiantes">
-                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                        Estudiantes
-                    </a>
-                    <a class="nav-item" href="#materias">
-                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
-                        Materias
-                    </a>
-                </div>
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
 
-                <div class="nav-group">
-                    <p class="nav-label">Académico</p>
-                    <a class="nav-item" href="#inscripciones">
-                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg>
-                        Inscripciones
-                    </a>
-                    <a class="nav-item" href="#calificaciones">
-                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg>
-                        Calificaciones
-                    </a>
-                    <a class="nav-item" href="#profesores">
-                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>
-                        Profesores
-                    </a>
-                </div>
+        <!-- SECCIÓN DE INICIO -->
+        <section id="inicio">
+            <h2>Bienvenidos a UniCore</h2>
+<img src="img/universidad.jpg"
+     alt="Estudiantes universitarios utilizando tecnología"
+     width="600">
+            <p>
+                UniCore es una plataforma universitaria moderna,
+                creada como proyecto estudiantil para la asignatura
+                de Desarrollo Web.
+            </p>
 
-                <div class="nav-group">
-                    <p class="nav-label">Administración</p>
-                    <a class="nav-item" href="#usuarios">
-                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
-                        Usuarios
-                    </a>
-                </div>
-            </nav>
+            <p>
+                Nuestro objetivo es ofrecer una experiencia educativa
+                rápida, accesible y agradable para estudiantes y profesores.
+            </p>
+        </section>
 
-            <div class="sidebar__footer">
-                <div class="term-card">
-                    <span class="term-card__label">Trimestre actual</span>
-                    <div class="term-card__row">
-                        <span class="term-card__code">2026-34</span>
-                        <span class="badge badge-primary badge-sm">En curso</span>
-                    </div>
-                </div>
+        <!-- SECCIÓN SOBRE NOSOTROS -->
+        <section id="nosotros">
+            <h2>¿Qué es UniCore?</h2>
 
-                <a class="help-link" href="#">
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
-                    Centro de ayuda
-                </a>
-            </div>
-        </aside>
+            <p>
+                UniCore es una plataforma completamente nueva que busca
+                reemplazar la plataforma Moodle de nuestra institución,
+                debido a los problemas de lentitud, poca adaptación a
+                dispositivos móviles y una experiencia de usuario confusa.
+            </p>
 
-        <div class="app-main">
+            <p>
+                Buscamos facilitar la comunicación, organización y
+                administración de las actividades académicas.
+            </p>
+        </section>
 
-            <header class="topbar">
-                <div class="topbar__title-group">
-                    <p class="breadcrumb">Inicio / Panel general</p>
-                    <h1 class="page-title">Sistema de Gestión Académica</h1>
-                </div>
+        <!-- SECCIÓN DE FUNCIONALIDADES -->
+        <section id="funcionalidades">
+            <h2>Funcionalidades principales</h2>
 
-                <div class="topbar__actions">
-                    <label class="searchbar">
-                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-                        <input aria-label="Buscar en el sistema" placeholder="Buscar en el sistema">
-                    </label>
+            <article>
+                <h3>Autenticación y roles</h3>
+                <p>
+                    Acceso para estudiantes, profesores y administradores,
+                    con permisos según cada tipo de usuario.
+                </p>
+            </article>
 
-                    <button class="icon-btn" aria-label="Mensajes">
-                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <article>
+                <h3>Gestión de cursos</h3>
+                <p>
+                    Permite explorar cursos, inscribirse y consultar
+                    la información general de cada asignatura.
+                </p>
+            </article>
+
+            <article>
+                <h3>Materiales educativos</h3>
+                <p>
+                    Facilita la carga y descarga de archivos,
+                    organizados por curso y tema.
+                </p>
+            </article>
+
+            <article>
+                <h3>Gestión de tareas</h3>
+                <p>
+                    Permite crear, enviar y calificar tareas,
+                    incluyendo la entrega de archivos.
+                </p>
+            </article>
+
+            <article>
+                <h3>Panel de fechas límite</h3>
+                <p>
+                    Presenta un resumen de las fechas de vencimiento
+                    de todos los cursos.
+                </p>
+            </article>
+
+            <article>
+                <h3>Anuncios</h3>
+                <p>
+                    Los profesores pueden publicar noticias y avisos
+                    importantes para cada curso.
+                </p>
+            </article>
+        </section>
+
+        <!-- SECCIÓN DE BENEFICIOS -->
+        <section id="beneficios">
+            <h2>Beneficios de UniCore</h2>
+
+            <ul>
+                <li>Plataforma rápida y organizada.</li>
+                <li>Diseño adaptable a dispositivos móviles.</li>
+                <li>Mejor experiencia para estudiantes y profesores.</li>
+                <li>Acceso organizado a materiales y tareas.</li>
+                <li>Información académica centralizada.</li>
+            </ul>
+        </section>
+
+        <!-- GALERÍA DE CURSOS - FASE 2 -->
+        <section id="galeria-cursos" class="unicore-galeria">
+
+            <h2>Explora nuestros cursos</h2>
+
+            <p>
+                Descubre algunas de las áreas académicas
+                disponibles en nuestra plataforma UniCore.
+            </p>
+
+            <div class="unicore-galeria-contenedor">
+
+                <!-- CURSO 1 -->
+                <article class="unicore-curso">
+                    <img src="img/informatica.jpg"
+                         alt="Estudiante trabajando en informática">
+
+                    <h3>Informática</h3>
+
+                    <p>
+                        Aprende programación, tecnología y desarrollo
+                        de aplicaciones web.
+                    </p>
+
+                    <button type="button">
+                        Explorar curso
                     </button>
-
-                    <span class="topbar__divider"></span>
-
-                    <button class="user-menu" aria-label="Cuenta de Ana Rodríguez">
-                        <span class="avatar">AR</span>
-                        <span class="user-menu__data">
-                            <span class="user-menu__name">Ana Rodríguez</span>
-                            <span class="user-menu__role">Administradora</span>
-                        </span>
-                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-                    </button>
-                </div>
-            </header>
-
-            <header class="mobile-topbar">
-                <div class="mobile-topbar__left">
-                    <button class="icon-btn" data-nav-toggle aria-label="Abrir menú">
-                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
-                    </button>
-                    <span class="mobile-topbar__title">Inicio</span>
-                </div>
-
-                <div class="mobile-topbar__actions">
-                    <button class="icon-btn" aria-label="Mensajes">
-                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-                    </button>
-                </div>
-            </header>
-
-            <main class="content">
-
-                <article class="card" id="inicio">
-                    <div class="card-header">
-                        <div class="stack" style="--stack-gap: 4px">
-                            <span class="kicker">Bienvenido</span>
-                            <h2 class="section-title">Bienvenidos a nuestra plataforma</h2>
-                        </div>
-                        <span class="badge badge-success">Sistema activo</span>
-                    </div>
-
-                    <div class="card-body stack" style="--stack-gap: 16px">
-                        <p class="text-body">
-                            El Sistema de Gestión Académica es una aplicación
-                            web diseñada para facilitar la administración
-                            y organización de los procesos académicos.
-                        </p>
-
-                        <div class="cluster">
-                            <a class="btn btn-primary" href="#servicios">Explorar servicios</a>
-                            <a class="btn btn-secondary" href="#estudiantes">Ver estudiantes</a>
-                        </div>
-
-                        <img src="assets/img/educacion.jpg"
-                             alt="Estudiantes en un entorno educativo"
-                             width="480">
-                    </div>
                 </article>
 
-                <section id="servicios" class="stack">
-                    <div class="row-between">
-                        <div class="stack" style="--stack-gap: 4px">
-                            <h2 class="section-title">Nuestros servicios académicos</h2>
-                            <p class="text-support">Seis módulos para cubrir el ciclo académico completo.</p>
-                        </div>
-                    </div>
+                <!-- CURSO 2 -->
+                <article class="unicore-curso">
+                    <img src="img/administracion.jpg"
+                         alt="Estudiantes de administración">
 
-                    <div class="grid-cards">
-                        <article class="card" id="estudiantes">
-                            <div class="card-body stack" style="--stack-gap: 10px">
-                                <span class="avatar">
-                                    <svg class="icon icon-lg" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                                </span>
-                                <h3 class="card-title">Registro de estudiantes</h3>
-                                <p class="text-support">Permite organizar y registrar la información de los estudiantes.</p>
-                            </div>
-                        </article>
+                    <h3>Administración</h3>
 
-                        <article class="card" id="materias">
-                            <div class="card-body stack" style="--stack-gap: 10px">
-                                <span class="avatar">
-                                    <svg class="icon icon-lg" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
-                                </span>
-                                <h3 class="card-title">Consulta de materias</h3>
-                                <p class="text-support">Facilita la consulta de las materias disponibles.</p>
-                            </div>
-                        </article>
+                    <p>
+                        Desarrolla conocimientos sobre gestión,
+                        organización y administración empresarial.
+                    </p>
 
-                        <article class="card" id="inscripciones">
-                            <div class="card-body stack" style="--stack-gap: 10px">
-                                <span class="avatar">
-                                    <svg class="icon icon-lg" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg>
-                                </span>
-                                <h3 class="card-title">Gestión de inscripciones</h3>
-                                <p class="text-support">Permite organizar los procesos de inscripción.</p>
-                            </div>
-                        </article>
+                    <button type="button">
+                        Explorar curso
+                    </button>
+                </article>
 
-                        <article class="card" id="calificaciones">
-                            <div class="card-body stack" style="--stack-gap: 10px">
-                                <span class="avatar">
-                                    <svg class="icon icon-lg" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg>
-                                </span>
-                                <h3 class="card-title">Consulta de calificaciones</h3>
-                                <p class="text-support">Facilita la consulta de los resultados académicos.</p>
-                            </div>
-                        </article>
+                <!-- CURSO 3 -->
+                <article class="unicore-curso">
+                    <img src="img/matematicas.jpg"
+                         alt="Estudiante estudiando matemáticas">
 
-                        <article class="card" id="profesores">
-                            <div class="card-body stack" style="--stack-gap: 10px">
-                                <span class="avatar">
-                                    <svg class="icon icon-lg" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>
-                                </span>
-                                <h3 class="card-title">Administración de profesores</h3>
-                                <p class="text-support">Permite organizar la información del personal docente.</p>
-                            </div>
-                        </article>
+                    <h3>Matemáticas</h3>
 
-                        <article class="card" id="usuarios">
-                            <div class="card-body stack" style="--stack-gap: 10px">
-                                <span class="avatar">
-                                    <svg class="icon icon-lg" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
-                                </span>
-                                <h3 class="card-title">Gestión de usuarios</h3>
-                                <p class="text-support">Organiza los usuarios que tendrán acceso al sistema.</p>
-                            </div>
-                        </article>
-                    </div>
-                </section>
+                    <p>
+                        Fortalece tus conocimientos en razonamiento
+                        lógico y resolución de problemas.
+                    </p>
 
-                <footer class="stack" style="--stack-gap: 2px">
-                    <p class="text-support">© 2026 Sistema de Gestión Académica.</p>
-                    <p class="text-support">Todos los derechos reservados.</p>
-                </footer>
+                    <button type="button">
+                        Explorar curso
+                    </button>
+                </article>
 
-            </main>
+            </div>
 
-            <nav class="bottom-nav" aria-label="Navegación móvil">
-                <a class="bottom-nav__item" href="index.html" aria-current="page">
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
-                    <span>Inicio</span>
-                </a>
-                <a class="bottom-nav__item" href="#materias">
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
-                    <span>Materias</span>
-                </a>
-                <a class="bottom-nav__item" href="#inscripciones">
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg>
-                    <span>Inscripciones</span>
-                </a>
-                <a class="bottom-nav__item" href="#usuarios">
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
-                    <span>Usuarios</span>
-                </a>
-            </nav>
+            <!-- BOTONES DE INTERACCIÓN -->
+            <div class="unicore-galeria-controles">
 
-        </div>
-    </div>
+                <button type="button" id="curso-anterior">
+                    Anterior
+                </button>
 
-    <script>
-        const app = document.querySelector(".app");
-        const navToggle = document.querySelector("[data-nav-toggle]");
+                <span id="contador-cursos" aria-live="polite">
+                    3 cursos disponibles
+                </span>
 
-        navToggle?.addEventListener("click", () => {
-            app.dataset.nav = app.dataset.nav === "open" ? "closed" : "open";
-        });
+                <button type="button" id="curso-siguiente">
+                    Siguiente
+                </button>
 
-        app?.addEventListener("click", (event) => {
-            if (app.dataset.nav === "open" && !event.target.closest(".sidebar")) {
-                app.dataset.nav = "closed";
-            }
-        });
-    </script>
+            </div>
 
+        </section>
+        <!-- FIN GALERÍA DE CURSOS -->
+
+        <!-- SECCIÓN FUERA DEL ALCANCE -->
+        <section id="alcance">
+            <h2>Funciones para futuras versiones</h2>
+
+            <p>
+                En esta primera etapa, UniCore no incluirá
+                las siguientes funcionalidades:
+            </p>
+
+            <ul>
+                <li>Videoconferencias en tiempo real.</li>
+                <li>Integración con sistemas institucionales de calificaciones.</li>
+                <li>Aplicaciones móviles nativas.</li>
+                <li>Funcionamiento sin conexión a Internet.</li>
+            </ul>
+
+            <p>
+                Estas características podrán considerarse
+                para futuras fases del proyecto.
+            </p>
+        </section>
+
+        <!-- SECCIÓN DEL ESTADO DEL PROYECTO -->
+        <section id="estado">
+            <h2>Estado del proyecto</h2>
+
+            <p>
+                UniCore se encuentra en su fase inicial de desarrollo.
+                Actualmente, el alcance y la arquitectura del sistema
+                están en proceso de definición.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer id="contacto">
+        <h2>UniCore</h2>
+
+        <p>
+            Proyecto estudiantil de la asignatura de Desarrollo Web.
+        </p>
+
+        <p>
+            Licencia: Todos los derechos reservados por el equipo,
+            salvo que se indique lo contrario.
+        </p>
+
+        <p>&copy; 2026 UniCore. Todos los derechos reservados.</p>
+    </footer>
+ <!-- ARCHIVO JAVASCRIPT -->
+    <script src="script.js" defer></script>
 </body>
-
 </html>
