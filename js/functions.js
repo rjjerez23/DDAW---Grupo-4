@@ -89,7 +89,7 @@ function validateTerms(checked) {
 const VALIDATORS = {
   nombre: validateName,
   matricula: validateStudentId,
-  correo: validateEmail,
+  // correo: validateEmail,
   telefono: validatePhone,
   carrera: validateCareer,
   comentarios: validateComments,
