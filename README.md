@@ -32,3 +32,40 @@ These are candidates for a later phase, not MVP.
 ## License
 
 Course project — all rights reserved by the team unless stated otherwise.
+
+
+## Preparación de la Fase 2 - JavaScript
+
+### Revisión de la estructura del proyecto
+
+Se revisó la organización de los archivos desarrollados durante la Fase 1 para comprobar que permiten integrar las funcionalidades JavaScript.
+
+- `index.html`: página principal de UniCore.
+- `views/registro.html`: formulario de registro de estudiantes.
+- `css/styles.css`: estilos compartidos del proyecto.
+- `js/constants.js`: constantes y reglas utilizadas en las validaciones.
+- `js/functions.js`: funciones JavaScript y eventos del formulario.
+- `js/functions.test.js`: pruebas automatizadas de las validaciones.
+
+### Integración de JavaScript externo
+
+Se verificó que el formulario de registro utiliza archivos JavaScript externos mediante las siguientes etiquetas:
+
+```html
+<script src="../js/constants.js"></script>
+<script src="../js/functions.js"></script>
+```
+
+El orden de carga es importante porque `functions.js` utiliza constantes definidas en `constants.js`.
+
+Esta estructura permite mantener separados el HTML, los estilos CSS y la lógica JavaScript, facilitando el mantenimiento y el trabajo colaborativo.
+
+### Verificación
+
+Las pruebas automatizadas pueden ejecutarse desde la raíz del proyecto mediante:
+
+`node --test js/functions.test.js`
+
+Los resultados deben revisarse nuevamente después de integrar los cambios de los demás integrantes.
+
+- `js/script.js`: contiene la lógica del menú lateral, separada del HTML.

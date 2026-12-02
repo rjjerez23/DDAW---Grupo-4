@@ -263,21 +263,8 @@
 
     <script src="./js/constants.js"></script>
     <script src="./js/functions.js"></script>
+<script src="./js/script.js"></script>
 
-    <script>
-        const app = document.querySelector(".app");
-        const navToggle = document.querySelector("[data-nav-toggle]");
-
-        navToggle?.addEventListener("click", () => {
-            app.dataset.nav = app.dataset.nav === "open" ? "closed" : "open";
-        });
-
-        app?.addEventListener("click", (event) => {
-            if (app.dataset.nav === "open" && !event.target.closest(".sidebar")) {
-                app.dataset.nav = "closed";
-            }
-        });
-    </script>
 
 </body>
 
