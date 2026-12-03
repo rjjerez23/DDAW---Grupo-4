@@ -231,6 +231,55 @@
                         </article>
                     </div>
                 </section>
+                 
+<!-- Componente dinámico - Persona 5 -->
+<section class="card" id="galeria-cursos">
+
+    <div class="card-header">
+        <div class="stack">
+            <span class="kicker">Oferta académica</span>
+            <h2 class="section-title">Explora nuestros cursos</h2>
+        </div>
+
+        <span class="badge badge-primary" id="curso-contador">
+            Curso 1 de 3
+        </span>
+    </div>
+
+    <div class="card-body stack" style="--stack-gap: 16px">
+
+        <h3 class="card-title" id="curso-titulo">
+            Informática
+        </h3>
+
+        <p class="text-support" id="curso-descripcion">
+            Aprende programación y desarrollo web.
+        </p>
+
+        <div class="cluster">
+            <button type="button" class="btn btn-primary"
+                    id="curso-explorar">
+                Explorar curso
+            </button>
+        </div>
+
+        <p id="curso-detalles" class="text-body" hidden></p>
+
+        <div class="cluster">
+            <button type="button" class="btn btn-secondary"
+                    id="curso-anterior">
+                Anterior
+            </button>
+
+            <button type="button" class="btn btn-primary"
+                    id="curso-siguiente">
+                Siguiente
+            </button>
+        </div>
+
+    </div>
+</section>
+<!-- Fin del componente dinámico -->
 
                 <footer class="stack" style="--stack-gap: 2px">
                     <p class="text-support">© 2026 Sistema de Gestión Académica.</p>
@@ -278,7 +327,7 @@
             }
         });
     </script>
-
+     <script src="galeria.js" defer></script>
 </body>
 
 </html>
