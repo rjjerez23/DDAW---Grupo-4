@@ -89,7 +89,7 @@ function validateTerms(checked) {
 const VALIDATORS = {
   nombre: validateName,
   matricula: validateStudentId,
-  // correo: validateEmail,
+  correo: validateEmail,
   telefono: validatePhone,
   carrera: validateCareer,
   comentarios: validateComments,
@@ -115,6 +115,14 @@ function initRegistrationForm(form) {
   if (!form) return;
   const success = document.querySelector("[data-form-success]");
   const fields = () => Array.from(form.elements).filter((control) => control.id in VALIDATORS);
+
+  fields().forEach((control) => {
+    const eventName = control.type === "checkbox" || control.tagName === "SELECT" ? "change" : "input";
+    control.addEventListener(eventName, () => {
+      if (success) success.hidden = true;
+      validateField(control);
+    });
+  });
 
   form.addEventListener("submit", (event) => {
     event.preventDefault();

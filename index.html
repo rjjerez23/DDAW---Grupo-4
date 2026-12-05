@@ -47,6 +47,10 @@
 
                 <div class="nav-group">
                     <p class="nav-label">Académico</p>
+                    <a class="nav-item" href="views/registro.html">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" x2="19" y1="8" y2="14"/><line x1="22" x2="16" y1="11" y2="11"/></svg>
+                        Registro
+                    </a>
                     <a class="nav-item" href="#inscripciones">
                         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg>
                         Inscripciones
@@ -151,8 +155,8 @@
                         </p>
 
                         <div class="cluster">
-                            <a class="btn btn-primary" href="#servicios">Explorar servicios</a>
-                            <a class="btn btn-secondary" href="#estudiantes">Ver estudiantes</a>
+                            <a class="btn btn-primary" href="views/registro.html">Registrar estudiante</a>
+                            <a class="btn btn-secondary" href="#servicios">Explorar servicios</a>
                         </div>
 
                         <img src="assets/img/educacion.jpg"
@@ -177,6 +181,7 @@
                                 </span>
                                 <h3 class="card-title">Registro de estudiantes</h3>
                                 <p class="text-support">Permite organizar y registrar la información de los estudiantes.</p>
+                                <a class="link" href="views/registro.html">Ir al registro</a>
                             </div>
                         </article>
 
@@ -232,6 +237,55 @@
                     </div>
                 </section>
 
+                                <!-- Componente dinámico - Persona 5 -->
+                <section class="card" id="galeria-cursos">
+
+                    <div class="card-header">
+                        <div class="stack">
+                            <span class="kicker">Oferta académica</span>
+                            <h2 class="section-title">Explora nuestros cursos</h2>
+                        </div>
+
+                        <span class="badge badge-primary" id="curso-contador">
+                            Curso 1 de 3
+                        </span>
+                    </div>
+
+                    <div class="card-body stack" style="--stack-gap: 16px">
+
+                        <h3 class="card-title" id="curso-titulo">
+                            Informática
+                        </h3>
+
+                        <p class="text-support" id="curso-descripcion">
+                            Aprende programación y desarrollo web.
+                        </p>
+
+                        <div class="cluster">
+                            <button type="button" class="btn btn-primary"
+                                    id="curso-explorar">
+                                Explorar curso
+                            </button>
+                        </div>
+
+                        <p id="curso-detalles" class="text-body" hidden></p>
+
+                        <div class="cluster">
+                            <button type="button" class="btn btn-secondary"
+                                    id="curso-anterior">
+                                Anterior
+                            </button>
+
+                            <button type="button" class="btn btn-primary"
+                                    id="curso-siguiente">
+                                Siguiente
+                            </button>
+                        </div>
+
+                    </div>
+                </section>
+                <!-- Fin del componente dinámico -->
+
                 <footer class="stack" style="--stack-gap: 2px">
                     <p class="text-support">© 2026 Sistema de Gestión Académica.</p>
                     <p class="text-support">Todos los derechos reservados.</p>
@@ -248,9 +302,9 @@
                     <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
                     <span>Materias</span>
                 </a>
-                <a class="bottom-nav__item" href="#inscripciones">
-                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg>
-                    <span>Inscripciones</span>
+                <a class="bottom-nav__item" href="views/registro.html">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" x2="19" y1="8" y2="14"/><line x1="22" x2="16" y1="11" y2="11"/></svg>
+                    <span>Registro</span>
                 </a>
                 <a class="bottom-nav__item" href="#usuarios">
                     <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
@@ -265,7 +319,7 @@
     <script src="./js/functions.js"></script>
 <script src="./js/script.js"></script>
 
-
+    <script src="./galeria.js" defer></script>
 </body>
 
 </html>
