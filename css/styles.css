@@ -1108,6 +1108,16 @@ dialog {
   padding: 20px 24px;
 }
 
+.card-body > img {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius-md);
+}
+
+.grid-cards .card-body {
+  height: 100%;
+}
+
 .card-footer {
   display: flex;
   align-items: center;
@@ -2840,6 +2850,20 @@ dialog {
 
   .section-title {
     font-size: var(--text-xl);
+  }
+
+  .card-header,
+  .card-body,
+  .card-footer {
+    padding-inline: 18px;
+  }
+
+  .card-footer {
+    flex-wrap: wrap;
+  }
+
+  .card-footer .btn {
+    flex: 1 1 auto;
   }
 }
 
