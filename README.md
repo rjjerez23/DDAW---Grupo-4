@@ -69,3 +69,7 @@ Las pruebas automatizadas pueden ejecutarse desde la raíz del proyecto mediante
 Los resultados deben revisarse nuevamente después de integrar los cambios de los demás integrantes.
 
 - `js/script.js`: contiene la lógica del menú lateral, separada del HTML.
+
+## Preparación de las fases 3 y 4
+
+El proyecto se prepara para el backend de la Fase 3 con PHP tradicional y MySQL/MariaDB, y para la Fase 4 con Laravel. Ambas fases trabajarán con la base de datos `unicore` y el CRUD de la entidad `estudiantes`.
