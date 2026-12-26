@@ -1,0 +1,159 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f0f3f8;
+    min-height: 100vh;
+}
+
+.contenedor {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.tarjeta-login,
+.tarjeta-panel {
+    background: #ffffff;
+    width: 100%;
+    max-width: 440px;
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.logo h1 {
+    color: #003876;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.logo h1 span {
+    color: #ce2028;
+}
+
+.logo p {
+    color: #777;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.encabezado {
+    margin-bottom: 25px;
+}
+
+.encabezado h2,
+.bienvenida h2 {
+    color: #003876;
+    margin-bottom: 10px;
+}
+
+.encabezado p,
+.bienvenida > p {
+    color: #777;
+    font-size: 14px;
+}
+
+.campo {
+    margin-bottom: 20px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 9px;
+    color: #333;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.campo input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+}
+
+.campo input:focus {
+    border-color: #003876;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #003876;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ce2028;
+}
+
+.mensaje-error {
+    background: #ffe5e5;
+    color: #b00020;
+    padding: 12px;
+    border-radius: 7px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.pie {
+    margin-top: 30px;
+    text-align: center;
+    color: #999;
+    font-size: 11px;
+}
+
+.informacion {
+    background: #f0f3f8;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 25px 0;
+}
+
+.informacion p {
+    color: #444;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.informacion p:last-child {
+    margin-bottom: 0;
+}
+
+.boton-salir {
+    background: #ce2028;
+}
+
+.boton-salir:hover {
+    background: #a81720;
+}
+
+@media (max-width: 480px) {
+
+    .tarjeta-login,
+    .tarjeta-panel {
+        padding: 25px;
+    }
+
+}
